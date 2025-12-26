@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>  Menu Restaurant </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar is-danger has-shadow is-fixed-top " role="navigation">
+        <div class="container ">
+            <div class="navbar-brand">
+                <a class="navbar-item" href="restaurant.html">
+                    <span class="icon-text">
+                        <span class="icon has-text-white">
+                            <i class="fas fa-utensils fa-lg"></i>
+                        </span>
+                        <strong class="is-size-5 ml-2 has-text-white">Notre Menu</strong>
+                    </span>
+                </a>
+                <a role="button" class="navbar-burger" id="burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </a>
+            </div>
+            <div class="navbar-menu" id="nav-links">
+                <div class="navbar-start ">
+                    <a href="#entrees" class="navbar-item">Entrées</a>
+                    <a href="#plats" class="navbar-item">Plats Principaux</a>
+                    <a href="#desserts" class="navbar-item">Desserts</a>
+                    <a href="#boissons" class="navbar-item">Boissons</a>
+                </div>
+                <div class="navbar-end">
+                    <a href="index.html" class="navbar-item">
+                        <span class="icon">
+                            <i class="fas fa-home"></i>
+                        </span>
+                        <span>Accueil</span>
+                    </a>
+                    <div class="navbar-item">
+                        <div class="buttons">
+                            <a class="button is-warning is-rounded" href="#reservation">
+                                <span class="icon">
+                                    <i class="fas fa-calendar-check"></i>
+                                </span>
+                                <span>Réserver</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div style="height: 10 px;"></div>
+    <section class="hero is-white is-bold is-large restaurant-hero ">
+        <div class="hero-body ">
+            <div class="container has-text-centered">
+                <h1 class="title is-1 has-text-danger">
+                    Restaurant al benna  
+                </h1>   
+                <span class="icon is-large has-text-warning mb-4">
+                    <i class="fas fa-star fa-3x"></i>
+                    <i class="fas fa-star fa-3x"></i>
+                    <i class="fas fa-star fa-3x"></i>
+                </span>
+                
+                <h2 class="subtitle is-3 has-text-dark-ter">
+                    Une cuisine authentique et raffinée
+                </h2>
+                <p class="is-size-5 has-text-dark-ter mb-5">
+                    Découvrez les saveurs de la Tunisie 
+                </p>
+                <div class="card-image">
+                            <figure class="image is-16by9">
+                                <img src="https://leguideparisien.com/wp-content/uploads/2021/09/restaurants-tunisiens-paris.jpg">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                <div class="tags is-centered">
+                    <span class="tag is-warning is-large"><i class="fas fa-star mr-2"></i>Cuisine Traditionnelle</span>
+                    <span class="tag is-warning is-large"><i class="fas fa-fire mr-2"></i>Plats Faits avec amour</span>
+                    <span class="tag is-warning is-large"><i class="fas fa-leaf mr-2"></i>plats délicieux </span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section py-4 has-background-light">
+        <div class="container">
+            <div class="columns is-vcentered is-mobile">
+                <div class="column has-text-centered has-background-light">
+                    <span class="icon-text">
+                        <span class="icon has-text-danger">
+                            <i class="fas fa-clock fa-lg"></i>
+                        </span>
+                        <span class="ml-2 "><strong >Lun-Dim: 12h-23h</strong></span>
+                    </span>
+                </div>
+                <div class="column has-text-centered has-background-light">
+                    <span class="icon-text">
+                        <span class="icon has-text-danger">
+                            <i class="fas fa-phone fa-lg"></i>
+                        </span>
+                        <span class="ml-2 "><strong class="couleur">+216 XX XXX XXX</strong></span>
+                    </span>
+                </div>
+                <div class="column has-text-centered has-background-light">
+                    <span class="icon-text">
+                        <span class="icon has-text-danger">
+                            <i class="fas fa-map-marker-alt fa-lg"></i>
+                        </span>
+                        <span class="ml-2"><strong class="couleur">Nabeul,Tunisie</strong></span>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section  class="section has-background-white" id="entrees">
+        <div class="container has-background-white">
+            <div class="has-text-centered mb-6 ">
+                <span class="icon is-large has-text-danger   ">
+                    <i class="fas fa-bowl-food fa-2x  "></i>
+                </span>
+                <h2 class="title is-2 mt-3 has-background-white has-text-dark">Entrées</h2>
+                <p class="subtitle is-5 has-text-grey">Commencez votre repas en beauté</p>
+            </div>
+            <div class="columns is-multiline has-background-white">
+                <div class="column is-one-third">
+                    <div class="card menu-card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="https://parisalep.com/wp-content/uploads/2010/08/imgp7319_2.jpg?w=500" alt="Bric">
+                            </figure>
+                            <span class="menu-price">8 DT</span>
+                        </div>
+                        <div class="card-content ">
+                            <div class="media">
+                                <div class="media-content">
+                                    <p class="title is-4">Bric à l'œuf</p>
+                                    <div class="tags">
+                                        <span class="tag is-warning">Signature</span>
+                                        <span class="tag is-danger is-light">Épicé</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <p>Feuille croustillante garnie d'un œuf, thon, câpres et persil frais</p>
+                            </div>
+                        </div>
+                        <footer class="card-footer">
+                            <a class="card-footer-item has-text-danger menu-detail" data-item="brik">
+                                <span class="icon"><i class="fas fa-info-circle"></i></span>
+                                <span>Détails</span>
+                            </a>
+                        </footer>
+                    </div>
+                </div>
+                <div class="column is-one-third">
+                    <div class="card menu-card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFTy6ly3EJdg0beIEEAm5gAYTRCA3KuT2WeQ&s=600" alt="Slata Mechouia">
+                            </figure>
+                            <span class="menu-price">7 DT</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-content">
+                                    <p class="title is-4">Slata Mechouia</p>
+                                    <div class="tags">
+                                        <span class="tag is-success">Végétarien</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <p>Salade de légumes grillés, ail, citron et huile d'olive</p>
+                            </div>
+                        </div>
+                        <footer class="card-footer">
+                            <a class="card-footer-item has-text-danger menu-detail" data-item="mechouia">
+                                <span class="icon"><i class="fas fa-info-circle"></i></span>
+                                <span>Détails</span>
+                            </a>
+                        </footer>
+                    </div>
+                </div>
+                <div class="column is-one-third ">
+                    <div class="card menu-card ">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvDCzJQJ5cDV7ERsLtz0nY49cgz4iecblfow&s=800" alt="Chorba">
+                            </figure>
+                            <span class="menu-price">6 DT</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-content">
+                                    <p class="title is-4">Chorba Frik</p>
+                                    <div class="tags">
+                                        <span class="tag is-info is-light">Traditionnel</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <p>Soupe tunisienne au blé vert, viande et légumes</p>
+                            </div>
+                        </div>
+                        <footer class="card-footer">
+                            <a class="card-footer-item has-text-danger menu-detail" data-item="chorba">
+                                <span class="icon"><i class="fas fa-info-circle"></i></span>
+                                <span>Détails</span>
+                            </a>
+                        </footer>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section has-background-light" id="plats">
+        <div class="container">
+            <div class="has-text-centered mb-6">
+                <span class="icon is-large has-text-danger">
+                    <i class="fas fa-drumstick-bite fa-2x"></i>
+                </span>
+                <h2 class="title is-2 mt-3 has-text-dark">Plats Principaux</h2>
+                <p class="subtitle is-5 has-text-grey">Le cœur de notre cuisine</p>
+            </div>
+            <div class="columns is-multiline">
+                <div class="column is-one-third">
+                    <div class="card menu-card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="https://www.diari.tn/sites/default/files/image/recette/couscous-viande_0.jpg" alt="Couscous">
+                            </figure>
+                            <span class="menu-price">15 DT</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-content">
+                                    <p class="title is-4">Couscous</p>
+                                    <div class="tags">
+                                        <span class="tag is-warning">Signature</span>
+                                        <span class="tag is-danger">Best-Seller</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <p>Couscous aux légumes, agneau,viande </p>
+                            </div>
+                        </div>
+                        <footer class="card-footer">
+                            <a class="card-footer-item has-text-danger menu-detail" data-item="couscous">
+                                <span class="icon"><i class="fas fa-info-circle"></i></span>
+                                <span>Détails</span>
+                            </a>
+                        </footer>
+                    </div>
+                </div>
+                <div class="column is-one-third">
+                    <div class="card menu-card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="https://amourdecuisine.fr/wp-content/uploads/2022/03/tajine-tunisien-au-thon-facile.jpg" alt="Tajine">
+                            </figure>
+                            <span class="menu-price">7 DT</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-content">
+                                    <p class="title is-4">Tajine Malsouka</p>
+                                    <div class="tags">
+                                        <span class="tag is-info is-light">Spécialité</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <p>Tajine tunisien au poulet, œufs et fromage</p>
+                            </div>
+                        </div>
+                        <footer class="card-footer">
+                            <a class="card-footer-item has-text-danger menu-detail" data-item="tajine">
+                                <span class="icon"><i class="fas fa-info-circle"></i></span>
+                                <span>Détails</span>
+                            </a>
+                        </footer>
+                    </div>
+                </div>
+                <div class="column is-one-third">
+                    <div class="card menu-card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="https://www.bennasafi.com/media/large/1674483477_site.kamouneya.jpg" alt="Kamounia">
+                            </figure>
+                            <span class="menu-price">10 DT</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-content">
+                                    <p class="title is-4">Kamounia</p>
+                                    <div class="tags">
+                                        <span class="tag is-danger is-light">Épicé</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <p>Ragoût de bœuf au cumin, tomates et coriandre</p>
+                            </div>
+                        </div>
+                        <footer class="card-footer">
+                            <a class="card-footer-item has-text-danger menu-detail" data-item="kamounia">
+                                <span class="icon"><i class="fas fa-info-circle"></i></span>
+                                <span>Détails</span>
+                            </a>
+                        </footer>
+                    </div>
+                </div>
+                <div class="column is-one-third">
+                    <div class="card menu-card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="https://www.la-cuisine-marocaine.com/photos-recettes/01-daurade-a-la-tunisienne.jpg" alt="Poisson">
+                            </figure>
+                            <span class="menu-price">22 DT</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-content">
+                                    <p class="title is-4">Poisson Grillé</p>
+                                    <div class="tags">
+                                        <span class="tag is-info">Frais du jour</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <p>Dorade grillée, sauce chermoula et légumes</p>
+                            </div>
+                        </div>
+                        <footer class="card-footer">
+                            <a class="card-footer-item has-text-danger menu-detail" data-item="poisson">
+                                <span class="icon"><i class="fas fa-info-circle"></i></span>
+                                <span>Détails</span>
+                            </a>
+                        </footer>
+                    </div>
+                </div>
+                <div class="column is-one-third">
+                    <div class="card menu-card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZA6_O6rWaTmO_OPN8gdhzvdZ0QynHD8cxfg&s" alt="Mloukhia">
+                            </figure>
+                            <span class="menu-price">12 DT</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-content">
+                                    <p class="title is-4">Mloukhia</p>
+                                    <div class="tags">
+                                        <span class="tag is-info is-light">Traditionnel</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <p>Ragout de corète, bœuf et épices tunisiennes</p>
+                            </div>
+                        </div>
+                        <footer class="card-footer">
+                            <a class="card-footer-item has-text-danger menu-detail" data-item="mloukhia">
+                                <span class="icon"><i class="fas fa-info-circle"></i></span>
+                                <span>Détails</span>
+                            </a>
+                        </footer>
+                    </div>
+                </div>
+                <div class="column is-one-third">
+                    <div class="card menu-card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="https://www.femmeactuelle.fr/imgre/fit/~1~fac~2025~02~11~0b288392-da26-4e75-9772-f8b4d194cf31.jpeg/1200x900/focusPoint/520%2C633/pates-a-la-tunisienne-de-loulou-kitchen-la-recette-epicee-toute-simple-qui-va-vous-rechauffer-cet-hiver.jpg" alt="makrouna">
+                            </figure>
+                            <span class="menu-price">15 DT</span>
+                        </div>
+                        <div class="card-content">
+                            <div class="media">
+                                <div class="media-content">
+                                    <p class="title is-4">Makrouna</p>
+                                    <div class="tags">
+                                        <span class="tag is-warning">Chef's Special</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content">
+                                <p>makrouna boeuf,sauce,legumes </p>
+                            </div>
+                        </div>
+                        <footer class="card-footer">
+                            <a class="card-footer-item has-text-danger menu-detail" data-item="makrouna">
+                                <span class="icon"><i class="fas fa-info-circle"></i></span>
+                                <span>Détails</span>
+                            </a>
+                        </footer>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section has-background-white" id="desserts">
+        <div class="container has-background-white">
+            <div class="has-text-centered mb-6">
+                <span class="icon is-large has-text-danger">
+                    <i class="fas fa-cake-candles fa-2x"></i>
+                </span>
+                <h2 class="title is-2 mt-3 has-text-dark">Desserts</h2>
+                <p class="subtitle is-5 has-text-grey">La touche sucrée finale</p>
+            </div>
+            <div class="columns is-multiline  has-background-white ">
+                <div class="column is-one-quarter  ">
+                    <div class="card menu-card ">
+                        <div class="card-image">
+                            <figure class="image is-square">
+                                <img src="https://nabliya.com/cdn/shop/files/ka3kwar9a.jpg?v=1713132240&width=1200" alt="kaak warka">
+                            </figure>
+                            <span class="menu-price">5 DT</span>
+                        </div>
+                        <div class="card-content">
+                            <p class="title is-5">kaak warka</p>
+                            <p class="is-size-7">farine, beurre et parfumée à l'eau de rose ,pâte d'amande sucrée</p>
+                        </div>
+                        <footer class="card-footer">
+                            <a class="card-footer-item has-text-danger menu-detail" data-item="kaak-warka">Détails</a>
+                        </footer>
+                    </div>
+                </div>
+                <div class="column is-one-quarter">
+                    <div class="card menu-card">
+                        <div class="card-image">
+                            <figure class="image is-square">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT8HFVCbYN4MtvkgT1NCGiYUHS0yvFgWLofQ&s" alt="Baklawa">
+                            </figure>
+                            <span class="menu-price">6 DT</span>
+                        </div>
+                        <div class="card-content">
+                            <p class="title is-5">Baklawa</p>
+                            <p class="is-size-7">Feuilleté aux amandes et miel</p>
+                        </div>
+                        <footer class="card-footer">
+                            <a class="card-footer-item has-text-danger menu-detail" data-item="baklawa">Détails</a>
+                        </footer>
+                    </div>
+                </div>
+                <div class="column is-one-quarter">
+                    <div class="card menu-card">
+                        <div class="card-image">
+                            <figure class="image is-square">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAd1wiDwogXdL2ATD7hvdCc58gV_u5qN_B1A&s" alt="Bambalouni">
+                            </figure>
+                            <span class="menu-price">4 DT</span>
+                        </div>
+                        <div class="card-content">
+                            <p class="title is-5">Bambalouni</p>
+                            <p class="is-size-7">Beignets sucrés traditionnels</p>
+                        </div>
+                        <footer class="card-footer">
+                            <a class="card-footer-item has-text-danger menu-detail" data-item="bambalouni">Détails</a>
+                        </footer>
+                    </div>
+                </div>
+                <div class="column is-one-quarter">
+                    <div class="card menu-card">
+                        <div class="card-image">
+                            <figure class="image is-square">
+                                <img src="data:image/jpeg;base64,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" alt="Assida">
+                            </figure>
+                            <span class="menu-price">7 DT</span>
+                        </div>
+                        <div class="card-content">
+                            <p class="title is-5">Assida zgougou</p>
+                            <p class="is-size-7">graines de pin d'Alep,avec de l'eau,de la farine</p>
+                        </div>
+                        <footer class="card-footer">
+                            <a class="card-footer-item has-text-danger menu-detail" data-item="assida">Détails</a>
+                        </footer>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section has-background-white" id="boissons">
+        <div class="container">
+            <div class="has-text-centered mb-6">
+                <span class="icon is-large has-text-danger">
+                    <i class="fas fa-mug-hot fa-2x"></i>
+                </span>
+                <h2 class="title is-2 mt-3 has-text-dark">Boissons</h2>
+                <p class="subtitle is-5 has-text-grey">Pour accompagner votre repas</p>
+            </div>
+            <div class="columns is-centered">
+                <div class="column is-8">
+                    <div class="box ">
+                        <div class="columns is-multiline">
+                            <div class="column is-half">
+                                <h3 class="title is-5 has-text-danger mb-4">Boissons Chaudes</h3>
+                                <table class="table is-fullwidth is-hoverable">
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>Thé à la menthe</strong></td>
+                                            <td class="has-text-right">3 DT</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Café turc</strong></td>
+                                            <td class="has-text-right">2.5 DT</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Café express</strong></td>
+                                            <td class="has-text-right">3 DT</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Cappuccino</strong></td>
+                                            <td class="has-text-right">4 DT</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="column is-half">
+                                <h3 class="title is-5 has-text-danger mb-4">Boissons Fraîches</h3>
+                                <table class="table is-fullwidth is-hoverable">
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>Jus d'orange frais</strong></td>
+                                            <td class="has-text-right">4 DT</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Limonade maison</strong></td>
+                                            <td class="has-text-right">3.5 DT</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Boukha (eau minérale)</strong></td>
+                                            <td class="has-text-right">2 DT</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Sodas</strong></td>
+                                            <td class="has-text-right">3 DT</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section has-background-white" id="reservation ">
+        <div class="container">
+            <div class="columns is-centered has-background-white">
+                <div class="column is-6">
+                    <div class="box ">
+                        <h2 class="title is-3 has-text-centered has-text-danger">
+                            <span class="icon-text">
+                                <span class="icon"><i class="fas fa-calendar-check"></i></span>
+                                <span>Réservez votre table</span>
+                            </span>
+                        </h2>
+                        <div class="content has-text-centered">
+                            <p class="is-size-5 mb-5">
+                                Pour garantir votre place, nous vous recommandons de réserver à l'avance, 
+                                surtout le week-end et les jours fériés.
+                            </p>
+                            <div class="buttons is-centered has-text-danger-light ">
+                                <a href="tel:+21612345678 " class="button is-danger is-large ">
+                                    <span class="icon "><i class="fas fa-phone "></i></span>
+                                    <span>Appelez-nous</span>
+                                </a>
+                                <a href="#" class="button is-warning is-large ">
+                                    <span class="icon"><i class="fab fa-whatsapp"></i></span>
+                                    <span>WhatsApp</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="modal" id="item-modal">
+        <div class="modal-background"></div>
+        <div class="modal-card">
+            <header class="modal-card-head has-background-danger">
+                <p class="modal-card-title has-text-white" id="modal-title">Titre du plat</p>
+                <button class="delete" aria-label="close" id="close-modal"></button>
+            </header>
+            <section class="modal-card-body" id="modal-body">
+            </section>
+            <footer class="modal-card-foot">
+                <button class="button" id="close-modal-btn">Fermer</button>
+            </footer>
+        </div>
+    </div>
+    <footer class="footer  has-background-danger has-background-white  ">
+        <div class="content has-text-centered  ">
+            <p class="has-text-white mb-4 ">
+                <strong class="has-text-white"></strong><h1>Bienvenue </h1> 
+            </p>
+            <p class="mb-4">
+                <span class="icon-text"></span>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
